@@ -245,5 +245,4 @@ npm run client   # starts frontend only
 
 ---
 
-## License
-ISC
+
